@@ -14,4 +14,4 @@ Feel free to edit whatever.
 
 ### Internal links
 
-Coming up...
+* [Art mockups](https://github.com/Hyperborea-Experimental-Arts-Team/volunteer-portal/wiki/Art-Mockups)
