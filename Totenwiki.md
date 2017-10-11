@@ -1,0 +1,1 @@
+The Totenwiki is at [http://totenkitten.ddns.net:8080/xwiki](http://totenkitten.ddns.net:8080/xwiki)
